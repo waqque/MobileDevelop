@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ArrayAdapter</string>
+    <string name="hint_name">Введите имя</string>
+    <string name="add_person">Добавить</string>
+
+    <string-array name="first_names">
+        <item>Александр</item>
+        <item>Дмитрий</item>
+        <item>Максим</item>
+        <item>Сергей</item>
+        <item>Андрей</item>
+        <item>Алексей</item>
+        <item>Артём</item>
+        <item>Иван</item>
+        <item>Михаил</item>
+        <item>Николай</item>
+    </string-array>
+
+    <string-array name="last_names">
+        <item>Иванов</item>
+        <item>Петров</item>
+        <item>Сидоров</item>
+        <item>Смирнов</item>
+        <item>Кузнецов</item>
+        <item>Попов</item>
+        <item>Васильев</item>
+        <item>Соколов</item>
+        <item>Михайлов</item>
+        <item>Новиков</item>
+    </string-array>
+</resources>
