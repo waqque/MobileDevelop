@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Box body -->
+    <path
+        android:fillColor="#1E88E5"
+        android:strokeColor="#212121"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M34,82 H166 V174 H34 Z" />
+
+    <!-- Box lid -->
+    <path
+        android:fillColor="#1565C0"
+        android:strokeColor="#212121"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M24,56 H176 V84 H24 Z" />
+
+    <!-- Vertical ribbon -->
+    <path
+        android:fillColor="#0D47A1"
+        android:strokeColor="#212121"
+        android:strokeWidth="5"
+        android:pathData="M88,56 H112 V174 H88 Z" />
+
+    <!-- Horizontal ribbon -->
+    <path
+        android:fillColor="#0D47A1"
+        android:strokeColor="#212121"
+        android:strokeWidth="5"
+        android:pathData="M34,118 H166 V140 H34 Z" />
+
+    <!-- Ribbon bow left loop -->
+    <path
+        android:fillColor="#1E88E5"
+        android:strokeColor="#212121"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M100,56 C78,56 54,48 54,32 C54,20 68,16 80,24 C90,30 96,42 100,56 Z" />
+
+    <!-- Ribbon bow right loop -->
+    <path
+        android:fillColor="#1E88E5"
+        android:strokeColor="#212121"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M100,56 C122,56 146,48 146,32 C146,20 132,16 120,24 C110,30 104,42 100,56 Z" />
+
+    <!-- Bow center knot -->
+    <path
+        android:fillColor="#0D47A1"
+        android:strokeColor="#212121"
+        android:strokeWidth="5"
+        android:pathData="M90,46 H110 V60 H90 Z" />
+</vector>
