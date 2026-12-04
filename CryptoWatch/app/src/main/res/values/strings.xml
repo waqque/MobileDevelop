@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CryptoWatch</string>
+    <string name="label_crypto">Криптовалюта</string>
+    <string name="label_fiat">Фиатная валюта</string>
+    <string name="label_current_quote">Текущая котировка</string>
+    <string name="placeholder_quote">Нажмите «Обновить» для загрузки курса</string>
+    <string name="btn_refresh">Обновить курс</string>
+    <string name="label_auto_update">Автообновление по таймеру</string>
+    <string name="label_interval_sec">Интервал (сек):</string>
+    <string name="label_history">История котировок</string>
+    <string name="btn_clear_history">Очистить</string>
+    <string name="status_loading">Загрузка...</string>
+</resources>
