@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Базовая палитра цветов -->
+    <color name="palette_crimson">#FFE63946</color>
+    <color name="palette_coral">#FFF4A261</color>
+    <color name="palette_amber">#FFE9C46A</color>
+    <color name="palette_emerald">#FF2A9D8F</color>
+    <color name="palette_teal">#FF219EBC</color>
+    <color name="palette_navy">#FF264653</color>
+    <color name="palette_indigo">#FF3F37C9</color>
+    <color name="palette_violet">#FF7209B7</color>
+    <color name="palette_magenta">#FFF72585</color>
+    <color name="palette_mint">#FF80ED99</color>
+    <color name="palette_sky">#FF90E0EF</color>
+    <color name="palette_sand">#FFF1FAEE</color>
+
+    <integer-array name="palette_colors">
+        <item>@color/palette_crimson</item>
+        <item>@color/palette_coral</item>
+        <item>@color/palette_amber</item>
+        <item>@color/palette_emerald</item>
+        <item>@color/palette_teal</item>
+        <item>@color/palette_navy</item>
+        <item>@color/palette_indigo</item>
+        <item>@color/palette_violet</item>
+        <item>@color/palette_magenta</item>
+        <item>@color/palette_mint</item>
+        <item>@color/palette_sky</item>
+        <item>@color/palette_sand</item>
+    </integer-array>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RecyclerViewK25</string>
+    <string name="template">#%1$08X</string>
+    <string name="btn_generate_palette">Палитра</string>
+    <string name="btn_add_color">+ Цвет</string>
+    <string name="btn_shuffle">Перемешать</string>
+    <string name="btn_layout_grid">Сетка</string>
+    <string name="btn_layout_linear">Список</string>
+    <string name="toast_color_selected">Цвет: %1$s</string>
+    <string name="toast_color_removed">Удалён: %1$s</string>
+</resources>
